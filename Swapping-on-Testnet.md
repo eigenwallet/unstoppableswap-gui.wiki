@@ -5,7 +5,7 @@ The GUI is currently defaulting to testnet until we feel it is safe enough to us
 - A Testnet3 Electrum Wallet (Bitcoin)
 - A Stagenet Monero GUI Wallet
 
-## Electrum
+## Getting your Electrum wallet ready
 
 Download Electrum from the official [site](https://electrum.org/#download) and then start the wallet with the `--testnet` flag.
 
@@ -29,7 +29,7 @@ If you install Electrum on Windows, you will have two programs you can start. On
 
 To get some free Testnet coins visit a faucet like [this](https://testnet-faucet.mempool.co) one.
 
-## Monero
+## Getting your Monero wallet ready
 
 If you use the `monero-wallet-cli` you simply need to start it with the `--stagenet` flag. If you use the GUI you can follow [this](https://www.youtube.com/watch?v=5E4aO3UAqJo) tutorial by the COMIT guys.
 
