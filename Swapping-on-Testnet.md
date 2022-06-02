@@ -1,5 +1,3 @@
-# Swap on Testnet/Stagenet
-
 The GUI is currently defaulting to testnet until we feel it is safe enough to use on mainnet. This means that `testnet3` bitcoin will be swapped for `stagenet` Monero. You will need to set up two wallets to perform a swap:
 
 - A Testnet3 Electrum Wallet (Bitcoin)
